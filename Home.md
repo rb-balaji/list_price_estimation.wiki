@@ -121,6 +121,7 @@ Contributions are welcome! Please fork the repository and submit pull requests.
 - [Scikit-learn documentation](https://scikit-learn.org/stable/documentation.html)
 - [XGBoost documentation](https://xgboost.readthedocs.io/en/latest/)
 - [Pandas documentation](https://pandas.pydata.org/pandas-docs/stable/)
+- [Random Forest documentation](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestRegressor.html)
 
 ---
 
